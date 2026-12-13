@@ -1,0 +1,45 @@
+INVENTORY = {
+    "SKU-201": dict(name="Steel Flange 4 inch", stock=45, min_level=60, buffer=15, unit_cost=240,
+                    criticality="normal", primary_supplier="Nile Steel Parts", primary_lead_days=4,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-202": dict(name="Industrial Seal Kit V2", stock=14, min_level=20, buffer=6, unit_cost=520,
+                    criticality="critical", primary_supplier="Delta Seals Co.", primary_lead_days=5,
+                    backup_supplier="Cairo Industrial Supply", backup_lead_days=2, backup_unit_cost=560),
+    "SKU-203": dict(name="Cutting Coolant 20L Drum", stock=18, min_level=12, buffer=4, unit_cost=1100,
+                    criticality="normal", primary_supplier="Misr Fluids & Oils", primary_lead_days=3,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-204": dict(name="Limit Switch IP67", stock=7, min_level=15, buffer=5, unit_cost=410,
+                    criticality="critical", primary_supplier="Automation Hub", primary_lead_days=6,
+                    backup_supplier="Delta Seals Co.", backup_lead_days=4, backup_unit_cost=435),
+    "SKU-205": dict(name="Heavy Duty Conveyor Belt Meter", stock=85, min_level=50, buffer=20, unit_cost=310,
+                    criticality="normal", primary_supplier="Nile Steel Parts", primary_lead_days=5,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-206": dict(name="Ball Bearing 6205 ZZ", stock=12, min_level=20, buffer=8, unit_cost=340,
+                    criticality="normal", primary_supplier="Delta Seals Co.", primary_lead_days=5,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-207": dict(name="Hydraulic Filter Element", stock=6, min_level=10, buffer=5, unit_cost=480,
+                    criticality="critical", primary_supplier="Cairo Industrial Supply", primary_lead_days=2,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-208": dict(name="Proximity Sensor M18", stock=9, min_level=14, buffer=6, unit_cost=590,
+                    criticality="critical", primary_supplier="Automation Hub", primary_lead_days=6,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-209": dict(name="Industrial Grease Cartridge 400g", stock=22, min_level=18, buffer=10, unit_cost=185,
+                    criticality="normal", primary_supplier="Misr Fluids & Oils", primary_lead_days=3,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+    "SKU-210": dict(name="Stainless Steel Pipe 2 inch Meter", stock=30, min_level=45, buffer=15, unit_cost=420,
+                    criticality="normal", primary_supplier="Nile Steel Parts", primary_lead_days=4,
+                    backup_supplier=None, backup_lead_days=None, backup_unit_cost=None),
+}
+
+SUPPLIERS = {
+    "Nile Steel Parts":        dict(email="orders@nilesteelparts-demo.com",  on_time_pct=92),
+    "Delta Seals Co.":         dict(email="sales@deltaseals-demo.com",       on_time_pct=85),
+    "Cairo Industrial Supply": dict(email="urgent@cairoindustrial-demo.com", on_time_pct=95),
+    "Misr Fluids & Oils":      dict(email="orders@misrfluids-demo.com",      on_time_pct=97),
+    "Automation Hub":          dict(email="support@automationhub-demo.com",  on_time_pct=70),
+}
+
+MONTHLY_USE = {
+    "SKU-201": 40, "SKU-202": 12, "SKU-203": 8, "SKU-204": 10, "SKU-205": 30,
+    "SKU-206": 14, "SKU-207": 6, "SKU-208": 9, "SKU-209": 15, "SKU-210": 25,
+}

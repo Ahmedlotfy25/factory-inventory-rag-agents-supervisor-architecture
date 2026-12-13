@@ -1,0 +1,3 @@
+MODEL = "llama3.1:8b"
+NUM_CTX = 8192
+REQUEST_TIMEOUT = 180
